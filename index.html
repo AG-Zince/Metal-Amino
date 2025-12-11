@@ -45,12 +45,12 @@
 </head>
 <body class="bg-gray-50 text-gray-800 relative">
 
-    <!-- Floating Line Button (Updated) -->
-    <!-- Changed link and text, removed Line ID line -->
-    <a href="http://line.me/ti/p/%40srf4102i" target="_blank" class="fixed right-0 top-1/2 -translate-y-1/2 z-[60] bg-[#00B900] text-white p-3 md:p-4 rounded-l-xl shadow-2xl flex items-center gap-3 transition-all duration-300 hover:pr-6 border-l-2 border-white/20 group line-pulse hover:bg-[#009900] text-decoration-none">
-        <i class="fa-brands fa-line text-4xl md:text-5xl"></i>
-        <div class="flex flex-col text-left">
-            <span class="font-bold text-sm md:text-base leading-tight whitespace-nowrap">สอบถามและสั่งซื้อผลิตภัณฑ์</span>
+    <!-- Floating Line Button (Updated: Icon only, expand on hover) -->
+    <a href="http://line.me/ti/p/%40srf4102i" target="_blank" class="fixed right-0 top-1/2 -translate-y-1/2 z-[60] bg-[#00B900] text-white p-3 md:p-4 rounded-l-xl shadow-2xl flex items-center transition-all duration-500 border-l-2 border-white/20 group line-pulse hover:bg-[#009900] text-decoration-none overflow-hidden hover:pr-6 w-auto">
+        <i class="fa-brands fa-line text-4xl md:text-5xl shrink-0"></i>
+        <!-- Text container: width 0 by default, expands on hover -->
+        <div class="max-w-0 overflow-hidden group-hover:max-w-[300px] transition-all duration-500 ease-in-out">
+            <span class="font-bold text-sm md:text-base leading-tight whitespace-nowrap pl-0 group-hover:pl-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100 block">สอบถามและสั่งซื้อผลิตภัณฑ์</span>
         </div>
     </a>
 
@@ -134,8 +134,8 @@
     <section id="features" class="py-16 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <!-- Added Image before the text as requested -->
-                <img src="https://i.postimg.cc/PrbVK0RN/meth-l-xam-no.png" alt="Metal-Amino Icon" class="w-24 md:w-32 mx-auto mb-6 drop-shadow-lg hover:scale-110 transition duration-300">
+                <!-- Added Image before the text as requested - Increased size by ~20% (w-24->w-32, md:w-32->md:w-40) -->
+                <img src="https://i.postimg.cc/PrbVK0RN/meth-l-xam-no.png" alt="Metal-Amino Icon" class="w-32 md:w-40 mx-auto mb-6 drop-shadow-lg hover:scale-110 transition duration-300">
                 
                 <h2 class="text-3xl md:text-4xl font-bold text-green-800 mb-4">ทำไมต้อง "เมทัล-อะมิโน"?</h2>
                 <div class="w-24 h-1 bg-yellow-400 mx-auto rounded mb-6"></div>
